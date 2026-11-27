@@ -1,0 +1,38 @@
+# Secrets
+.env
+**/.env
+
+# Node.js
+node_modules/
+**/node_modules/
+dist/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+
+# Fichiers sensibles
+.env
+.env.*
+!.env.example
+
+# Sauvegardes et fichiers texte temporaires
+*.bak
+*.backup*
+*.txt
+
+# Logs
+*.log
+logs/
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Fichiers temporaires
+*.tmp
+*.temp
